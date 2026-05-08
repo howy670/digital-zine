@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Curated Digital Zine</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand-container">
+            <h1>Curated Digital Zine</h1>
+            <p id="daily-track" class="daily-track"></p>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Gallery</a></li>
+                <li><a href="editorial.html">Editorial</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <button id="darkroom-toggle">Enter Darkroom</button>
+        </nav>
+    </header>
+
+    <main class="about-main">
+        <section class="intro">
+            <h2>About Me</h2>
+            <p>An exploration of visual and textual mediums. Bridging the gap between analog formats and digital curation.</p>
+        </section>
+
+        <div class="about-layout">
+            
+            <div class="media-container">
+                <img src="images/profile-photo.jpg" 
+                    srcset="images/profile-photo@2x.jpg 2x" 
+                    alt="A portrait of the creator" 
+                    class="profile-image"
+                    width="800" height="1422">
+
+                <video controls width="100%" poster="images/video-poster.jpg" class="about-video">
+                    <source src="media/stream-of-consciousness.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="media-caption">"Shadows of Reality" — A visual inquiry</p>
+            </div>
+
+            <div class="bio-content">
+                <h3>Howard Yu</h3>
+                <p>New York-based undergraduate student, navigating the intersections of Economics, Mathematics, and creative disciplines. This digital zine serves as a curated archive of independent projects, ranging from medium format photography to academic essays and audiovisual edits.</p>
+                
+                <p>The philosophical approach to this publication emphasizes a return to intentional reading and viewing, countering the fleeting nature of modern digital consumption with a focus on classical aesthetics, physical mediums, and profound narratives.</p>
+                
+                <div class="contact-form-container">
+    <h3>Contact</h3>
+    <form action="https://formspree.io/f/mdabzelj" method="POST" id="contact-form">
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name" required placeholder="Your Name">
+        </div>
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" name="_replyto" id="email" required placeholder="Your Email">
+        </div>
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea name="message" id="message" rows="5" required placeholder="Your Message"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+</div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Howard. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Curated Digital Zine</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="brand-container">
+            <h1>Curated Digital Zine</h1>
+            <p id="daily-track" class="daily-track"></p>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Gallery</a></li>
+                <li><a href="editorial.html">Editorial</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <button id="darkroom-toggle">Enter Darkroom</button>
+        </nav>
+    </header>
+
+    <main>
+            <section class="intro">
+                <h2>Selected Works: Medium Format Archives</h2>
+                <p>A curated visual narrative exploring natural landscapes, urban geometry, and human subjects. Captured exclusively on medium format.</p>
+            </section>
+
+            <nav class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="city">City</button>
+                <button class="filter-btn" data-filter="portrait">Portrait</button>
+            </nav>
+
+            <div class="gallery-grid">
+                
+                <article class="gallery-item nature">
+                    <img src="images/nature-01.jpg" 
+                        srcset="images/nature-01@2x.jpg 2x" 
+                        alt="Close-up of dried pink and white roses with a blurred teacup in the background" 
+                        width="800" height="1240">
+                    <p>“Dried”, New York</p>
+                </article>
+
+                <article class="gallery-item nature">
+                    <img src="images/nature-02.jpg" 
+                        srcset="images/nature-02@2x.jpg 2x" 
+                        alt="A single small pink flower tied to a twig with red string, surrounded by dark foliage" 
+                        width="800" height="600">
+                    <p>“Bound Flora”, f/5.6</p>
+                </article>
+
+                <article class="gallery-item city">
+                    <img src="images/city-01.jpg" 
+                        srcset="images/city-01@2x.jpg 2x" 
+                        alt="City skyline at twilight viewed from a high-rise balcony with foliage in the foreground" 
+                        width="800" height="600">
+                    <p>“Twilight”, New York</p>
+                </article>
+
+                <article class="gallery-item city">
+                    <img src="images/city-02.jpg" 
+                        srcset="images/city-02@2x.jpg 2x" 
+                        alt="Pedestrians walking along a wet stone path beside an ancient rock wall with carved stone pagodas and figures" 
+                        width="800" height="1067">
+                    <p>“Walk by”, HeNan</p>
+                </article>
+
+                <article class="gallery-item portrait">
+                    <img src="images/portrait-01.jpg" 
+                        srcset="images/portrait-01@2x.jpg 2x" 
+                        alt="Motion blur of passengers boarding a subway train car" 
+                        width="800" height="534">
+                    <p>“Transit Blur”, New York</p>
+                </article>
+
+                <article class="gallery-item portrait">
+                    <img src="images/portrait-02.jpg" 
+                        srcset="images/portrait-02@2x.jpg 2x" 
+                        alt="Silhouetted figure looking out over a city harbor and skyline during a vibrant sunset" 
+                        width="800" height="988">
+                    <p>“Him”, New York</p>
+                </article>
+
+            </div>
+        </main>
+
+        <footer>
+        <p>&copy; 2026 Howard. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
